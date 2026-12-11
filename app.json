@@ -11,7 +11,7 @@
       "backgroundColor": "#0B1220"
     },
     "ios": {
-      "buildNumber": "22",
+      "buildNumber": "24",
       "icon": "./assets/fitlinks_logo_navy.png",
       "supportsTablet": true,
       "bundleIdentifier": "com.banditinnovations.fitlinks",
@@ -25,7 +25,7 @@
       }
     },
     "android": {
-      "versionCode": 21,
+      "versionCode": 22,
       "adaptiveIcon": {
         "foregroundImage": "./assets/fitlinks_logo_navy.png",
         "backgroundColor": "#0B1220"
